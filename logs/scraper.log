@@ -1,0 +1,371 @@
+2025-11-29 00:22:44 | INFO     | ============================================================
+2025-11-29 00:22:44 | INFO     | News Scraper Daemon Starting
+2025-11-29 00:22:44 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 00:22:44 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 00:22:44 | INFO     | Sync interval: 10 minutes
+2025-11-29 00:22:44 | INFO     | PR interval: 60 minutes
+2025-11-29 00:22:44 | INFO     | ============================================================
+2025-11-29 00:22:44 | INFO     | Setting up git remotes...
+2025-11-29 00:22:44 | INFO     | Configured origin remote with authentication
+2025-11-29 00:22:44 | INFO     | ----------------------------------------
+2025-11-29 00:22:44 | INFO     | Starting sync cycle...
+2025-11-29 00:22:44 | INFO     | Syncing with upstream...
+2025-11-29 00:22:45 | INFO     | Already up to date with upstream
+2025-11-29 00:22:45 | INFO     | Running scraper...
+2025-11-29 00:22:45 | INFO     | Found 492 new URLs to scrape
+2025-11-29 01:02:49 | INFO     | ============================================================
+2025-11-29 01:02:49 | INFO     | News Scraper Daemon Starting
+2025-11-29 01:02:49 | INFO     | Fork: TestUser/TestRepo
+2025-11-29 01:02:49 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 01:02:49 | INFO     | Sync interval: 10 minutes
+2025-11-29 01:02:49 | INFO     | PR interval: 60 minutes
+2025-11-29 01:02:49 | INFO     | ============================================================
+2025-11-29 01:02:49 | INFO     | Setting up git remotes...
+2025-11-29 01:02:49 | INFO     | Configured origin remote with authentication
+2025-11-29 01:02:49 | INFO     | ----------------------------------------
+2025-11-29 01:02:49 | INFO     | Starting sync cycle...
+2025-11-29 01:02:49 | INFO     | Syncing with upstream...
+2025-11-29 01:02:52 | INFO     | Behind upstream by 8 commits, merging...
+2025-11-29 01:02:54 | ERROR    | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-11-29 01:02:54 | ERROR    | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-11-29 01:02:54 | ERROR    | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-11-29 01:02:54 | ERROR    | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-11-29 01:02:54 | ERROR    | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-11-29 01:40:08 | INFO     | ============================================================
+2025-11-29 01:40:08 | INFO     | News Scraper Daemon Starting
+2025-11-29 01:40:08 | ERROR    | FORK_REPO environment variable not set!
+2025-11-29 01:40:08 | ERROR    | Please set it: export FORK_REPO='username/repo-name'
+2025-11-29 01:44:20 | INFO     | ============================================================
+2025-11-29 01:44:20 | INFO     | News Scraper Daemon Starting
+2025-11-29 01:44:20 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 01:44:20 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 01:44:20 | INFO     | Sync interval: 10 minutes
+2025-11-29 01:44:20 | INFO     | PR interval: 60 minutes
+2025-11-29 01:44:20 | INFO     | ============================================================
+2025-11-29 01:44:20 | INFO     | Setting up git remotes...
+2025-11-29 01:44:20 | INFO     | Added upstream remote: https://github.com/Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary.git
+2025-11-29 01:44:20 | INFO     | Configured origin remote with authentication
+2025-11-29 01:44:20 | INFO     | ----------------------------------------
+2025-11-29 01:44:20 | INFO     | Starting sync cycle...
+2025-11-29 01:44:20 | INFO     | Syncing with upstream...
+2025-11-29 01:44:25 | INFO     | Already up to date with upstream
+2025-11-29 01:44:25 | INFO     | Running scraper...
+2025-11-29 01:44:25 | INFO     | Found 402 new URLs to scrape
+2025-11-29 02:05:03 | INFO     | Scraper results: 402 success, 0 failed
+2025-11-29 02:05:03 | INFO     | Committing changes...
+2025-11-29 02:05:05 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-29 02:05
+2025-11-29 02:05:05 | INFO     | Committed log updates
+2025-11-29 02:05:05 | INFO     | Sync cycle complete
+2025-11-29 02:05:05 | INFO     | ----------------------------------------
+2025-11-29 02:05:05 | INFO     | Starting PR cycle...
+2025-11-29 02:05:20 | ERROR    | Command failed: git push origin main
+2025-11-29 02:05:20 | ERROR    | stderr: fatal: unable to access 'https://github.com/Hilo-Hilo/Hong-Kong-Fire-Documentary.git/': Could not resolve host: github.com
+
+2025-11-29 02:05:20 | INFO     | Managing PR...
+2025-11-29 02:05:30 | ERROR    | Failed to check for open PRs: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary/pulls?head=Hilo-Hilo%3Ascraper-updates&state=open (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0xe8a37cc35400>: Failed to resolve 'api.github.com' ([Errno -3] Temporary failure in name resolution)"))
+2025-11-29 02:05:30 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-29 02:05:55 | ERROR    | Command failed: git push origin scraper-updates --force
+2025-11-29 02:05:55 | ERROR    | stderr: fatal: unable to access 'https://github.com/Hilo-Hilo/Hong-Kong-Fire-Documentary.git/': Could not resolve host: github.com
+
+2025-11-29 02:05:55 | ERROR    | Failed to push: Command '['git', 'push', 'origin', 'scraper-updates', '--force']' returned non-zero exit status 128.
+2025-11-29 02:05:55 | ERROR    | Failed to push to PR branch
+2025-11-29 02:05:55 | INFO     | PR cycle complete
+2025-11-29 02:05:55 | INFO     | Run once mode, exiting...
+2025-11-29 02:10:46 | INFO     | ============================================================
+2025-11-29 02:10:46 | INFO     | News Scraper Daemon Starting
+2025-11-29 02:10:46 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 02:10:46 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 02:10:46 | INFO     | Sync interval: 10 minutes
+2025-11-29 02:10:46 | INFO     | PR interval: 60 minutes
+2025-11-29 02:10:46 | INFO     | ============================================================
+2025-11-29 02:10:46 | INFO     | Setting up git remotes...
+2025-11-29 02:10:46 | INFO     | Configured origin remote with authentication
+2025-11-29 02:10:46 | INFO     | ----------------------------------------
+2025-11-29 02:10:46 | INFO     | Starting sync cycle...
+2025-11-29 02:10:46 | INFO     | Syncing with upstream...
+2025-11-29 02:10:52 | INFO     | Already up to date with upstream
+2025-11-29 02:10:52 | INFO     | Running scraper...
+2025-11-29 02:10:52 | INFO     | Found 53 new URLs to scrape
+2025-11-29 02:26:38 | INFO     | ============================================================
+2025-11-29 02:26:38 | INFO     | News Scraper Daemon Starting
+2025-11-29 02:26:38 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 02:26:38 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 02:26:38 | INFO     | Sync interval: 10 minutes
+2025-11-29 02:26:38 | INFO     | PR interval: 60 minutes
+2025-11-29 02:26:38 | INFO     | ============================================================
+2025-11-29 02:26:39 | INFO     | gh CLI authenticated
+2025-11-29 02:26:39 | INFO     | Setting up git remotes...
+2025-11-29 02:26:39 | INFO     | Configured origin remote
+2025-11-29 02:26:39 | INFO     | ----------------------------------------
+2025-11-29 02:26:39 | INFO     | Starting sync cycle...
+2025-11-29 02:26:39 | INFO     | Syncing with upstream...
+2025-11-29 02:26:39 | INFO     | Already up to date with upstream
+2025-11-29 02:26:39 | INFO     | Running scraper...
+2025-11-29 02:26:39 | INFO     | Found 44 new URLs to scrape
+2025-11-29 02:36:40 | ERROR    | Scraper error: [Errno 32] Broken pipe
+2025-11-29 02:36:40 | INFO     | Committing changes...
+2025-11-29 02:36:40 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-29 02:36
+2025-11-29 02:36:40 | INFO     | Committed log updates
+2025-11-29 02:36:40 | INFO     | Sync cycle complete
+2025-11-29 02:36:40 | INFO     | ----------------------------------------
+2025-11-29 02:36:40 | INFO     | Starting PR cycle...
+2025-11-29 02:36:42 | INFO     | Managing PR...
+2025-11-29 02:36:43 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-29 02:36:43 | ERROR    | Command failed: git checkout scraper-updates
+2025-11-29 02:36:43 | ERROR    | stderr: error: Your local changes to the following files would be overwritten by checkout:
+	logs/scraper.log
+Please commit your changes or stash them before you switch branches.
+Aborting
+
+2025-11-29 02:36:43 | ERROR    | Failed to push: Command '['git', 'checkout', 'scraper-updates']' returned non-zero exit status 1.
+2025-11-29 02:36:43 | ERROR    | Failed to push to PR branch
+2025-11-29 02:36:43 | INFO     | PR cycle complete
+2025-11-29 02:36:43 | INFO     | Run once mode, exiting...
+2025-11-29 02:40:04 | INFO     | ============================================================
+2025-11-29 02:40:04 | INFO     | News Scraper Daemon Starting
+2025-11-29 02:40:04 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 02:40:04 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 02:40:04 | INFO     | Sync interval: 10 minutes
+2025-11-29 02:40:04 | INFO     | PR interval: 60 minutes
+2025-11-29 02:40:04 | INFO     | ============================================================
+2025-11-29 02:40:04 | ERROR    | gh CLI not found! Please install it: https://cli.github.com/
+2025-11-29 02:40:35 | INFO     | ============================================================
+2025-11-29 02:40:35 | INFO     | News Scraper Daemon Starting
+2025-11-29 02:40:35 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 02:40:35 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 02:40:35 | INFO     | Sync interval: 10 minutes
+2025-11-29 02:40:35 | INFO     | PR interval: 60 minutes
+2025-11-29 02:40:35 | INFO     | ============================================================
+2025-11-29 02:40:35 | ERROR    | gh CLI not found! Please install it: https://cli.github.com/
+2025-11-29 02:41:04 | INFO     | ============================================================
+2025-11-29 02:41:04 | INFO     | News Scraper Daemon Starting
+2025-11-29 02:41:04 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-29 02:41:04 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-29 02:41:04 | INFO     | Sync interval: 10 minutes
+2025-11-29 02:41:04 | INFO     | PR interval: 60 minutes
+2025-11-29 02:41:04 | INFO     | ============================================================
+2025-11-29 02:41:04 | INFO     | gh CLI authenticated
+2025-11-29 02:41:04 | INFO     | Setting up git remotes...
+2025-11-29 02:41:04 | INFO     | Configured origin remote
+2025-11-29 02:41:04 | INFO     | ----------------------------------------
+2025-11-29 02:41:04 | INFO     | Starting sync cycle...
+2025-11-29 02:41:04 | INFO     | Syncing with upstream...
+2025-11-29 02:41:04 | INFO     | Already up to date with upstream
+2025-11-29 02:41:04 | INFO     | Running scraper...
+2025-11-29 02:41:04 | INFO     | Found 41 new URLs to scrape
+2025-11-29 03:41:27 | INFO     | Scraper results: 32 success, 9 failed
+2025-11-29 03:41:27 | INFO     | Committing changes...
+2025-11-29 03:41:27 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-29 03:41
+2025-11-29 03:41:27 | INFO     | Committed log updates
+2025-11-29 03:41:27 | INFO     | Sync cycle complete
+2025-11-29 03:41:27 | INFO     | ----------------------------------------
+2025-11-29 03:41:27 | INFO     | Starting PR cycle...
+2025-11-29 03:41:28 | ERROR    | Command failed: git push origin main
+2025-11-29 03:41:28 | ERROR    | stderr: To https://github.com/Hilo-Hilo/Hong-Kong-Fire-Documentary.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Hilo-Hilo/Hong-Kong-Fire-Documentary.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+2025-11-29 03:41:28 | INFO     | Managing PR...
+2025-11-29 03:41:29 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-29 03:41:29 | ERROR    | Command failed: git checkout scraper-updates
+2025-11-29 03:41:29 | ERROR    | stderr: error: Your local changes to the following files would be overwritten by checkout:
+	logs/scraper.log
+Please commit your changes or stash them before you switch branches.
+Aborting
+
+2025-11-29 03:41:29 | ERROR    | Failed to push: Command '['git', 'checkout', 'scraper-updates']' returned non-zero exit status 1.
+2025-11-29 03:41:29 | ERROR    | Failed to push to PR branch
+2025-11-29 03:41:29 | INFO     | PR cycle complete
+2025-11-29 03:42:29 | INFO     | ----------------------------------------
+2025-11-29 03:42:29 | INFO     | Starting sync cycle...
+2025-11-29 03:42:29 | INFO     | Syncing with upstream...
+2025-11-29 03:42:29 | INFO     | Already up to date with upstream
+2025-11-29 03:42:29 | INFO     | Running scraper...
+2025-11-29 03:42:29 | INFO     | Found 9 new URLs to scrape
+2025-11-29 04:09:24 | INFO     | Scraper results: 5 success, 4 failed
+2025-11-29 04:09:24 | INFO     | Committing changes...
+2025-11-29 04:09:24 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-29 04:09
+2025-11-29 04:09:24 | INFO     | Committed log updates
+2025-11-29 04:09:24 | INFO     | Sync cycle complete
+2025-11-29 04:09:24 | INFO     | ----------------------------------------
+2025-11-29 04:09:24 | INFO     | Starting PR cycle...
+2025-11-29 04:09:24 | ERROR    | Command failed: git push origin main
+2025-11-29 04:09:24 | ERROR    | stderr: To https://github.com/Hilo-Hilo/Hong-Kong-Fire-Documentary.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Hilo-Hilo/Hong-Kong-Fire-Documentary.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+2025-11-29 04:09:24 | INFO     | Managing PR...
+2025-11-29 04:09:25 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-29 04:09:25 | ERROR    | Command failed: git checkout scraper-updates
+2025-11-29 04:09:25 | ERROR    | stderr: error: Your local changes to the following files would be overwritten by checkout:
+	logs/scraper.log
+Please commit your changes or stash them before you switch branches.
+Aborting
+
+2025-11-29 04:09:25 | ERROR    | Failed to push: Command '['git', 'checkout', 'scraper-updates']' returned non-zero exit status 1.
+2025-11-29 04:09:25 | ERROR    | Failed to push to PR branch
+2025-11-29 04:09:25 | INFO     | PR cycle complete
+2025-11-29 04:10:25 | INFO     | ----------------------------------------
+2025-11-29 04:10:25 | INFO     | Starting sync cycle...
+2025-11-29 04:10:25 | INFO     | Syncing with upstream...
+2025-11-29 04:10:25 | INFO     | Behind upstream by 18 commits, merging...
+2025-11-30 01:26:48 | INFO     | ============================================================
+2025-11-30 01:26:48 | INFO     | News Scraper Daemon Starting
+2025-11-30 01:26:48 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-30 01:26:48 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-30 01:26:48 | INFO     | Sync interval: 10 minutes
+2025-11-30 01:26:48 | INFO     | PR interval: 60 minutes
+2025-11-30 01:26:48 | INFO     | ============================================================
+2025-11-30 01:26:48 | INFO     | gh CLI authenticated
+2025-11-30 01:26:48 | INFO     | Setting up git remotes...
+2025-11-30 01:26:48 | INFO     | Configured origin remote
+2025-11-30 01:26:48 | INFO     | ----------------------------------------
+2025-11-30 01:26:48 | INFO     | Starting sync cycle...
+2025-11-30 01:26:48 | INFO     | Syncing with upstream...
+2025-11-30 01:26:48 | INFO     | Already up to date with upstream
+2025-11-30 01:26:48 | INFO     | Running scraper...
+2025-11-30 01:26:49 | ERROR    | Scraper error: Expecting property name enclosed in double quotes: line 5535 column 1 (char 376524)
+2025-11-30 01:26:49 | INFO     | Committing changes...
+2025-11-30 01:26:49 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-30 01:26
+2025-11-30 01:26:49 | ERROR    | Command failed: git add /home/hansonwen/Hong-Kong-Fire-Documentary/logs/scraper.log
+2025-11-30 01:26:49 | ERROR    | stderr: The following paths are ignored by one of your .gitignore files:
+logs
+hint: Use -f if you really want to add them.
+hint: Turn this message off by running
+hint: "git config advice.addIgnoredFile false"
+
+2025-11-30 01:26:49 | INFO     | Sync cycle complete
+2025-11-30 01:26:49 | INFO     | ----------------------------------------
+2025-11-30 01:26:49 | INFO     | Starting PR cycle...
+2025-11-30 01:26:49 | INFO     | Managing PR...
+2025-11-30 01:26:50 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-30 01:29:08 | INFO     | ============================================================
+2025-11-30 01:29:08 | INFO     | News Scraper Daemon Starting
+2025-11-30 01:29:08 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-30 01:29:08 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-30 01:29:08 | INFO     | Sync interval: 10 minutes
+2025-11-30 01:29:08 | INFO     | PR interval: 60 minutes
+2025-11-30 01:29:08 | INFO     | ============================================================
+2025-11-30 01:29:09 | INFO     | gh CLI authenticated
+2025-11-30 01:29:09 | INFO     | Setting up git remotes...
+2025-11-30 01:29:09 | INFO     | Configured origin remote
+2025-11-30 01:29:09 | INFO     | ----------------------------------------
+2025-11-30 01:29:09 | INFO     | Starting sync cycle...
+2025-11-30 01:29:09 | INFO     | Syncing with upstream...
+2025-11-30 01:29:09 | INFO     | Already up to date with upstream
+2025-11-30 01:29:09 | INFO     | Running scraper...
+2025-11-30 01:29:09 | ERROR    | Scraper error: Expecting property name enclosed in double quotes: line 5535 column 1 (char 376524)
+2025-11-30 01:29:09 | INFO     | Committing changes...
+2025-11-30 01:29:09 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-30 01:29
+2025-11-30 01:29:09 | ERROR    | Command failed: git add /home/hansonwen/Hong-Kong-Fire-Documentary/logs/scraper.log
+2025-11-30 01:29:09 | ERROR    | stderr: The following paths are ignored by one of your .gitignore files:
+logs
+hint: Use -f if you really want to add them.
+hint: Turn this message off by running
+hint: "git config advice.addIgnoredFile false"
+
+2025-11-30 01:29:09 | INFO     | Sync cycle complete
+2025-11-30 01:29:09 | INFO     | ----------------------------------------
+2025-11-30 01:29:09 | INFO     | Starting PR cycle...
+2025-11-30 01:29:10 | INFO     | Managing PR...
+2025-11-30 01:29:10 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-30 01:30:27 | INFO     | ============================================================
+2025-11-30 01:30:27 | INFO     | News Scraper Daemon Starting
+2025-11-30 01:30:27 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-30 01:30:27 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-30 01:30:27 | INFO     | Sync interval: 10 minutes
+2025-11-30 01:30:27 | INFO     | PR interval: 60 minutes
+2025-11-30 01:30:27 | INFO     | ============================================================
+2025-11-30 01:30:30 | INFO     | gh CLI authenticated
+2025-11-30 01:30:30 | INFO     | Setting up git remotes...
+2025-11-30 01:30:30 | INFO     | Configured origin remote
+2025-11-30 01:30:30 | INFO     | ----------------------------------------
+2025-11-30 01:30:30 | INFO     | Starting sync cycle...
+2025-11-30 01:30:30 | INFO     | Syncing with upstream...
+2025-11-30 01:30:31 | INFO     | Already up to date with upstream
+2025-11-30 01:30:31 | INFO     | Running scraper...
+2025-11-30 01:30:31 | INFO     | Found 1 new URLs to scrape
+2025-11-30 01:30:39 | INFO     | Scraper results: 0 success, 1 failed
+2025-11-30 01:30:39 | INFO     | Committing changes...
+2025-11-30 01:30:39 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-30 01:30
+2025-11-30 01:30:39 | ERROR    | Command failed: git add /home/hansonwen/Hong-Kong-Fire-Documentary/logs/scraper.log
+2025-11-30 01:30:39 | ERROR    | stderr: The following paths are ignored by one of your .gitignore files:
+logs
+hint: Use -f if you really want to add them.
+hint: Turn this message off by running
+hint: "git config advice.addIgnoredFile false"
+
+2025-11-30 01:30:39 | INFO     | Sync cycle complete
+2025-11-30 01:30:39 | INFO     | ----------------------------------------
+2025-11-30 01:30:39 | INFO     | Starting PR cycle...
+2025-11-30 01:30:40 | INFO     | Managing PR...
+2025-11-30 01:30:41 | INFO     | Pushing to branch 'scraper-updates'...
+2025-11-30 01:37:54 | INFO     | ============================================================
+2025-11-30 01:37:54 | INFO     | News Scraper Daemon Starting
+2025-11-30 01:37:54 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-30 01:37:54 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-30 01:37:54 | INFO     | Sync interval: 10 minutes
+2025-11-30 01:37:54 | INFO     | PR interval: 60 minutes
+2025-11-30 01:37:54 | INFO     | ============================================================
+2025-11-30 01:37:54 | INFO     | gh CLI authenticated
+2025-11-30 01:37:54 | INFO     | Setting up git remotes...
+2025-11-30 01:37:54 | INFO     | Configured origin remote
+2025-11-30 01:37:59 | INFO     | gh CLI authenticated
+2025-11-30 01:37:59 | INFO     | ----------------------------------------
+2025-11-30 01:37:59 | INFO     | Running periodic health check...
+2025-11-30 01:37:59 | INFO     | gh CLI authenticated
+2025-11-30 01:37:59 | INFO     | Health check passed
+2025-11-30 01:37:59 | INFO     | ----------------------------------------
+2025-11-30 01:37:59 | INFO     | Starting sync cycle...
+2025-11-30 01:37:59 | INFO     | Syncing with upstream...
+2025-11-30 01:38:00 | INFO     | Behind upstream by 2 commits, merging...
+2025-11-30 02:03:34 | INFO     | ============================================================
+2025-11-30 02:03:34 | INFO     | News Scraper Daemon Starting
+2025-11-30 02:03:34 | INFO     | Fork: Hilo-Hilo/Hong-Kong-Fire-Documentary
+2025-11-30 02:03:34 | INFO     | Upstream: Hong-Kong-Emergency-Coordination-Hub/Hong-Kong-Fire-Documentary
+2025-11-30 02:03:34 | INFO     | Sync interval: 10 minutes
+2025-11-30 02:03:34 | INFO     | PR interval: 60 minutes
+2025-11-30 02:03:34 | INFO     | ============================================================
+2025-11-30 02:03:34 | INFO     | gh CLI authenticated
+2025-11-30 02:03:34 | INFO     | Setting up git remotes...
+2025-11-30 02:03:34 | INFO     | Configured origin remote
+2025-11-30 02:03:34 | INFO     | gh CLI authenticated
+2025-11-30 02:03:34 | INFO     | ----------------------------------------
+2025-11-30 02:03:34 | INFO     | Running periodic health check...
+2025-11-30 02:03:35 | INFO     | gh CLI authenticated
+2025-11-30 02:03:35 | INFO     | Health check passed
+2025-11-30 02:03:35 | INFO     | ----------------------------------------
+2025-11-30 02:03:35 | INFO     | Starting sync cycle...
+2025-11-30 02:03:35 | INFO     | Syncing with upstream...
+2025-11-30 02:03:35 | INFO     | Already up to date with upstream
+2025-11-30 02:03:35 | INFO     | Running scraper...
+2025-11-30 02:03:35 | INFO     | Found 1 new URLs to scrape
+2025-11-30 02:03:44 | INFO     | Scraper results: 0 success, 1 failed
+2025-11-30 02:03:44 | INFO     | Committing changes...
+2025-11-30 02:03:44 | INFO     | Committed: chore(scraper): auto-scrape 2025-11-30 02:03
+2025-11-30 02:03:44 | INFO     | Sync cycle complete
+2025-11-30 02:03:44 | INFO     | ----------------------------------------
+2025-11-30 02:03:44 | INFO     | Starting PR cycle...
+2025-11-30 02:03:44 | INFO     | Pushed to origin successfully
+2025-11-30 02:03:44 | INFO     | Managing PR...
+2025-11-30 02:03:45 | INFO     | Pushing to branch 'scraper-updates'...
